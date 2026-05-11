@@ -1,0 +1,15 @@
+Jocul va fi o versiune simplificată a Spânzurătorii, rulată în consolă. Scopul este ca un jucător să ghicească un cuvânt ascuns,
+literă cu literă, înainte de a epuiza un număr maxim de încercări.
+Pasul 1: Pregătirea jocului
+1. Cuvântul secret: La începutul jocului, programul trebuie să aleagă un cuvânt secret dintr-o listă predefinită. Pentru
+simplitate, poți furniza o listă de 5-10 cuvinte (de exemplu, ['python', 'programare', 'calculator', 'variabila', 'functie']).
+2. Afişarea inițială: Cuvântul secret trebuie afişat ca o serie de linii sau caractere de subliniere (_), câte una pentru fiecare
+literă. De exemplu, pentru cuvântul python, afişarea inițială va fi
+Pasul 2: Logica principală a jocului
+1. Numărul de încercări: Jucătorul are un număr fix de încercări, de exemplu 7. Fiecare ghicire greșită va reduce numărul de
+încercări rămase.
+2. Bucla de joc: Jocul se va desfăşura într-o buclă while care continuă atâta timp cât jucătorul mai are încercări şi cuvântul
+nu a fost ghicit complet.
+3. Introducerea utilizatorului: În fiecare tură, programul va cere jucătorului să introducă o literă.
+Asigură-te că intrarea este o singură literă și că o transformi în literă mică (lowercase) pentru a face comparația mai simplă.
+Page
